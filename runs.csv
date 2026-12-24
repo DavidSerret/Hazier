@@ -144,3 +144,4 @@ run_at,t0,outcome,firms,winds,cams,wind_source,grid_source,hotspots,clusters,kla
 2026-12-23T03:59:53Z,2026-12-23T03:00:00Z,written,ok,ok,ok,ecmwf_open_data,ads,234,10,23.7,,,6.3,,,6.7,,,4,,,10.9,,,1.6,,,13.9,,,13,,
 2026-12-23T12:52:47Z,2026-12-23T12:00:00Z,written,ok,ok,ok,ecmwf_open_data,ads,355,20,24.3,,,6.7,,,4.2,,,3.8,,,12.4,,,2.2,,,12.2,,,14.9,,
 2026-12-24T04:05:34Z,2026-12-24T04:00:00Z,written,ok,ok,ok,ecmwf_open_data,ads,186,10,29.3,,,7,,,5.9,,,6.7,,,15.2,,,2.7,,,12.3,,,12.9,,
+2026-12-24T12:56:57Z,2026-12-24T12:00:00Z,written,ok,ok,ok,ecmwf_open_data,ads,380,20,26.6,,,7,,,6.8,,,7.7,,,13.5,,,2.9,,,13.9,,,11,,
