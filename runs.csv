@@ -163,3 +163,4 @@ run_at,t0,outcome,firms,winds,cams,wind_source,grid_source,hotspots,clusters,kla
 2026-12-30T04:08:07Z,2026-12-30T04:00:00Z,written,ok,ok,ok,ecmwf_open_data,ads,291,12,46.5,,,8.3,,,4.7,,,6.6,,,14.1,,,4.6,,,13.2,,,11.6,,
 2026-12-30T13:23:54Z,2026-12-30T13:00:00Z,written,ok,ok,ok,ecmwf_open_data,ads,441,20,47.3,,,9.1,,,4.4,,,6.6,,,14.2,,,4.1,,,13.9,,,13,2,West Kalimantan
 2026-12-30T23:05:32Z,2026-12-30T23:00:00Z,written,ok,ok,ok,ecmwf_open_data,ads,496,20,38.6,,,9.8,,,5,,,7.7,,,14.6,,,3.3,,,13,,,8.3,4,West Kalimantan
+2026-12-31T04:18:53Z,2026-12-31T04:00:00Z,written,ok,ok,ok,ecmwf_open_data,ads,205,9,37.7,,,9.3,,,6,,,7.8,,,14.7,,,3.6,,,11.9,,,8,0,West Kalimantan
